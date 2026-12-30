@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-fk-trace"
+version = "1.0.0"
+description = "Locate broken SQLite foreign keys, even in WITHOUT ROWID tables"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Abdallah Mosulhy"}]
+keywords = ["sqlite", "foreign-keys", "migration", "data-quality", "database"]
+
+[project.urls]
+Repository = "https://github.com/abdallah-mosulhy/sqlite-fk-trace"
+Issues = "https://github.com/abdallah-mosulhy/sqlite-fk-trace/issues"
+
+[project.scripts]
+sqlite-fk-trace = "sqlite_fk_trace:main"
+
+[tool.setuptools]
+py-modules = ["sqlite_fk_trace"]
+
+[tool.ruff]
+line-length = 105
