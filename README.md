@@ -1,8 +1,12 @@
-# sqlite-fk-trace
+# SQLite FK Trace · SQLite foreign key diagnostics
 
 **Which rows broke the foreign key?** SQLite reports a null row ID for every violation in a `WITHOUT ROWID` table. Trace the failing constraint to the child’s primary key, see the missing reference and get a reusable diagnostic query.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#sqlite-fk-trace) · [Downloads](https://github.com/abdallah-mosulhy/sqlite-fk-trace/releases/latest) · No sign-in
+
 [Download the Python wheel](https://github.com/abdallah-mosulhy/sqlite-fk-trace/releases/latest/download/sqlite_fk_trace-1.0.0-py3-none-any.whl) · [Single file](sqlite_fk_trace.py) · [العربية](README_AR.md) · [MIT](LICENSE)
+
+[![Parent ID 42 → Trace child reference → Parent missing](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#sqlite-fk-trace)
 
 ## See it in one command
 
@@ -79,3 +83,8 @@ python -W error -m unittest
 ```
 
 The suite covers composite references, 150 combinations of affinity, collation and table layout, quoted identifiers, WAL snapshots, ambiguous schema failures, deferred transactions and checks that input bytes stay unchanged.
+
+## Related tools
+
+- [CSV Witness](https://github.com/abdallah-mosulhy/duckdb-csv-witness) — See which records DuckDB skipped and which values changed.
+- [Pairshift](https://github.com/abdallah-mosulhy/pairshift) — See which text IDs become accidental matches after type inference.
